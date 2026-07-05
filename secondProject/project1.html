@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Calculator</title>
+    <link href="project1.css" rel="stylesheet"/>
+</head>
+<body>
+
+    <header>
+        <h1>Student Result Calculator</h1>
+    </header>
+
+    <main>
+        <div id="sm">
+            <form id="calc-form" action="javascript:void(0);">
+
+                <p>
+                    <label for="name">Name: </label>
+                    <input type="text" id="name" placeholder="Enter Your Name ">
+                </p> 
+
+                <h3>Enter Your Subjects then Your Marks</h3>
+                
+                <p>
+                    <label for="s11">Subject 1 : </label><br>
+                    <input type="text" id="s11" placeholder="Enter Subject's Name "><br>
+                    <input type="number" id="s1" placeholder="Enter Marks">
+                </p>
+
+                <p>
+                    <label for="s22">Subject 2 : </label><br>
+                    <input type="text" id="s22" placeholder="Enter Subject's Name "><br>
+                    <input type="number" id="s2" placeholder="Enter Marks">
+                </p>
+
+                <p>
+                    <label for="s33">Subject 3 : </label><br>
+                    <input type="text" id="s33" placeholder="Enter Subject's Name "><br>
+                    <input type="number" id="s3" placeholder="Enter Marks">
+                </p>
+                
+                <p>
+                    <label for="s44">Subject 4 : </label><br>
+                    <input type="text" id="s44" placeholder="Enter Subject's Name "><br>
+                    <input type="number" id="s4" placeholder="Enter Marks">
+                </p>
+
+                <p>
+                    <label for="s55">Subject 5 : </label><br>
+                    <input type="text" id="s55" placeholder="Enter Subject's Name "><br>
+                    <input type="number" id="s5" placeholder="Enter Marks">
+                </p>
+
+                <input type="submit" value="Calculate">
+            </form>
+        </div>
+
+        
+
+        <div id="result-display">
+            <h3>Result Section</h3>
+            <p>Total Marks: <span id="res-total">-</span></p>
+            <p>Percentage: <span id="res-per">-</span>%</p>
+            <p>Grade: <span id="res-grade">-</span></p>
+            <p>Maximum Marks: <span id="res-max">-</span></p>
+            <p>Minimum Marks: <span id="res-min">-</span></p>
+        </div>
+    </main>
+
+    <footer>
+        </footer>
+
+    <script src="project1.js"></script>
+
+</body>
+</html>
