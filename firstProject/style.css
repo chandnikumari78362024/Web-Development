@@ -8,6 +8,16 @@
     --border-color: #2e3440;   /* Subtle border for sections */
 }
 
+/* ─── यहाँ हमने लाइट थीम के वेरिएबल्स जोड़े हैं (बिना कुछ पुराना डिलीट किए) ─── */
+body.dark-theme {
+    --bg-color: #f4f6f9;       /* Light Gray Background */
+    --card-bg: #ffffff;        /* Pure White for cards */
+    --text-main: #1f2937;      /* Dark gray for text */
+    --text-muted: #4b5563;     /* Muted dark gray */
+    --accent-yellow: #d97706;  /* Slightly darker Amber/Yellow for white background readability */
+    --border-color: #e5e7eb;   /* Light gray borders */
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -20,6 +30,7 @@ body {
     color: var(--text-main);
     line-height: 1.6;
     padding-bottom: 50px;
+    transition: background-color 0.3s ease, color 0.3s ease; /* स्मूथ थीम चेंज के लिए */
 }
 
 .container {
@@ -34,6 +45,7 @@ header {
     border-bottom: 2px solid var(--accent-yellow); /* Yellow bottom border line */
     padding: 60px 0;
     text-align: center;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 header h1 {
@@ -74,6 +86,12 @@ header h1 {
     border: 1px solid var(--border-color);
     margin-top: 25px;
     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* लाइट थीम में कार्ड्स का शैडो हल्का करने के लिए */
+body.dark-theme .card {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05); 
 }
 
 h2 {
@@ -148,6 +166,25 @@ ul li::before {
     left: 0;
     color: var(--accent-yellow);
     font-size: 0.95rem;
+}
+
+#Theme {
+    width: 50%;
+    background-color: var(--card-bg); /* बटन का बैकग्राउंड भी थीम के साथ बदलेगा */
+    color: var(--accent-yellow);
+    border: 1px solid var(--border-color);
+    padding: 14px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+#Theme:hover {
+    background-color: #000000;
+    color: #ffffff;
 }
 
 /* Footer styling */
