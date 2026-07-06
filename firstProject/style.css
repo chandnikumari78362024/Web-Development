@@ -8,7 +8,6 @@
     --border-color: #2e3440;   /* Subtle border for sections */
 }
 
-/* ─── यहाँ हमने लाइट थीम के वेरिएबल्स जोड़े हैं (बिना कुछ पुराना डिलीट किए) ─── */
 body.dark-theme {
     --bg-color: #f4f6f9;       /* Light Gray Background */
     --card-bg: #ffffff;        /* Pure White for cards */
